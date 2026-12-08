@@ -15,3 +15,9 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+## 📱 Download Remi
+
+[⬇️ Download Android APK](https://github.com/vibodha-samarasinghe/Remi-Student-Reminder-App/releases/latest)
+
+Install the APK on your Android device and start using Remi!
