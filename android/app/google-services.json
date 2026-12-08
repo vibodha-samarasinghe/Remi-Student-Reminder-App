@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "885745016352",
+    "project_id": "remi-student-planner",
+    "storage_bucket": "remi-student-planner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:885745016352:android:87682aaaf7d699cf002645",
+        "android_client_info": {
+          "package_name": "com.example.remi_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "885745016352-vm6nrc8d86a63bvjia6u3jsa9j1p3ns6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.remi_app",
+            "certificate_hash": "2e0299204a727752475cb86b8795a91ce1143092"
+          }
+        },
+        {
+          "client_id": "885745016352-0padds9auvjeuponegnjok6rd2bcsb6d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvAxve_xyHTDtE7p-S2MxZ2Mj83gIKl84"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "885745016352-0padds9auvjeuponegnjok6rd2bcsb6d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "885745016352-ltp8j5ede3mbtrv2uvdeluei3o7tv7v0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.remiApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

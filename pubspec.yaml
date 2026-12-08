@@ -1,0 +1,45 @@
+
+name: remi_app
+
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  lottie: ^3.5.1
+  shared_preferences: ^2.5.5
+  table_calendar: ^3.2.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.1
+  google_sign_in: ^7.2.0
+  firebase_auth: ^6.5.6
+  firebase_core: ^4.12.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/remi_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/
+    - assets/icon/remi_icon.png
